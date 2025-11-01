@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../Documents/eduford_img"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "Edufold"
+	}
+}
